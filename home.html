@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home | Client Ryan E. Tadem</title>
+  <meta name="description" content="Home page of Client Ryan E. Tadem, BSIT student and aspiring web developer." />
+
+  <!-- Apply saved theme before paint (same snippet on every page) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <strong>Client Tadem</strong>
+    <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+      <span class="theme-icon">🌙</span><span class="theme-label" hidden></span>
+    </button>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">CT</span> Client Tadem</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html">Overview</a>
+      <a href="home.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+        <span class="theme-icon">🌙</span><span class="theme-label">Dark mode</span>
+      </button>
+      <small>BSIT · NBSC</small>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- ===== HOME: intro + interactive portrait ===== -->
+    <section class="hero" id="home">
+      <div>
+        <p class="eyebrow">Home</p>
+        <h1>Client Ryan E. Tadem</h1>
+        <p class="lead">
+          I'm a 19-year-old Bachelor of Science in Information Technology student at
+          Northern Bukidnon State College. I enjoy turning ideas into working websites,
+          and my goal is to grow into a senior web developer.
+        </p>
+        <p>
+          I communicate clearly, lead teams well, and can juggle several tasks at once.
+          Away from the keyboard I play basketball, enjoy online games, and love cheerdance.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="about.html">More about me →</a>
+          <a class="btn" href="portfolio.html">View my work</a>
+        </div>
+      </div>
+
+      <div class="portrait-stage" data-portrait>
+        <div class="portrait-card">
+          <img src="image/profile-center.png" alt="Portrait of Client Ryan E. Tadem" width="900" height="900" />
+          <span class="portrait-badge">BSIT · NBSC</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AT A GLANCE: short facts that link to the About page ===== -->
+    <section class="reveal" id="glance">
+      <div class="section-head">
+        <p class="eyebrow">At a glance</p>
+        <h2>A quick look</h2>
+      </div>
+      <div class="grid">
+        <a class="card" href="about.html#education" style="color:inherit">
+          <h3>Education</h3>
+          <p>BSIT at Northern Bukidnon State College. Graduated senior high school with honors.</p>
+          <span class="project-link">See education →</span>
+        </a>
+        <a class="card" href="about.html#skills" style="color:inherit">
+          <h3>Skills</h3>
+          <p>HTML, CSS, JavaScript, Java, Git &amp; GitHub, networking and electronics.</p>
+          <span class="project-link">See skills →</span>
+        </a>
+        <a class="card" href="about.html#awards" style="color:inherit">
+          <h3>Achievements</h3>
+          <p>Leadership, research and speech awards, plus Dean's List.</p>
+          <span class="project-link">See achievements →</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> Client Ryan E. Tadem · Event Driven Programming Final Exam</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

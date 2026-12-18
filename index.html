@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Client Ryan E. Tadem | Portfolio</title>
+  <meta name="description" content="Portfolio of Client Ryan E. Tadem, BSIT student at Northern Bukidnon State College." />
+
+  <!-- Apply the saved theme BEFORE the page paints (prevents a light/dark flash).
+       The same snippet is in every page so the theme persists across pages. -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Mobile top bar (only visible on small screens) ===== -->
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <strong>Client Tadem</strong>
+    <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+      <span class="theme-icon">🌙</span><span class="theme-label" hidden></span>
+    </button>
+  </header>
+
+  <!-- ===== Sidebar navigation (shared by every page) ===== -->
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">CT</span> Client Tadem</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="sidebar-foot">
+      <!-- Theme toggle: clicking is handled in script.js -> initTheme() -->
+      <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+        <span class="theme-icon">🌙</span><span class="theme-label">Dark mode</span>
+      </button>
+      <small>BSIT · NBSC</small>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- ===== HERO: intro + interactive portrait ===== -->
+    <section class="hero" id="intro">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Client Ryan E. Tadem</h1>
+        <p class="lead">
+          BSIT student at Northern Bukidnon State College, building toward a career as a
+          senior web developer. I like clean interfaces, solid fundamentals and learning by shipping.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="portfolio.html">View my work →</a>
+          <a class="btn" href="about.html">About me</a>
+          <a class="btn" href="contact.html">Contact</a>
+        </div>
+        <div class="tag-list">
+          <span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">JavaScript</span>
+          <span class="badge">Java</span><span class="badge">Git &amp; GitHub</span>
+        </div>
+      </div>
+
+      <!-- data-portrait tells script.js to make this follow the mouse -->
+      <div class="portrait-stage" data-portrait>
+        <div class="portrait-card">
+          <img src="image/profile-center.png" alt="Portrait of Client Ryan E. Tadem" width="900" height="900" />
+          <span class="portrait-badge">Move your mouse 👀</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Highlight metrics ===== -->
+    <section class="reveal" aria-label="Highlights">
+      <div class="metrics">
+        <div class="metric"><strong>BSIT</strong><span>Program at NBSC</span></div>
+        <div class="metric"><strong>6+</strong><span>Technical skills</span></div>
+        <div class="metric"><strong>4</strong><span>Pages built by hand</span></div>
+        <div class="metric"><strong>12</strong><span>Map locations</span></div>
+      </div>
+    </section>
+
+    <!-- ===== Quick links into the other pages ===== -->
+    <section class="reveal" id="explore">
+      <div class="section-head">
+        <p class="eyebrow">Explore</p>
+        <h2>Where to next?</h2>
+      </div>
+      <div class="grid">
+        <a class="card" href="about.html" style="color:inherit">
+          <h3>About me</h3>
+          <p>Education, skills, hobbies and achievements.</p>
+          <span class="project-link">Read more →</span>
+        </a>
+        <a class="card" href="portfolio.html" style="color:inherit">
+          <h3>Portfolio</h3>
+          <p>My class activities and personal projects.</p>
+          <span class="project-link">See projects →</span>
+        </a>
+        <a class="card" href="contact.html" style="color:inherit">
+          <h3>Contact &amp; Map</h3>
+          <p>Send a message and explore places around me on an interactive map.</p>
+          <span class="project-link">Get in touch →</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> Client Ryan E. Tadem · Event Driven Programming Final Exam</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

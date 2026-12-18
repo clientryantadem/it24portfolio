@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About | Client Ryan E. Tadem</title>
+  <meta name="description" content="About Client Ryan E. Tadem: education, skills, hobbies and achievements." />
+
+  <!-- Apply saved theme before paint (same snippet on every page) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <strong>Client Tadem</strong>
+    <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+      <span class="theme-icon">🌙</span><span class="theme-label" hidden></span>
+    </button>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">CT</span> Client Tadem</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html">Overview</a>
+      <a href="home.html">Home</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+        <span class="theme-icon">🌙</span><span class="theme-label">Dark mode</span>
+      </button>
+      <small>BSIT · NBSC</small>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- ===== ABOUT: page header ===== -->
+    <section id="about-top">
+      <p class="eyebrow">About me</p>
+      <h1>About me</h1>
+      <p class="lead">
+        BSIT student at Northern Bukidnon State College, working toward becoming a senior web developer.
+        Here is my education, skills, hobbies and achievements.
+      </p>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="reveal" id="education">
+      <div class="section-head">
+        <p class="eyebrow">Education</p>
+        <h2>Educational background</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Bachelor of Science in Information Technology</h3>
+          <p><strong>Northern Bukidnon State College</strong> · Present</p>
+          <p>Courses include web systems and technologies, event-driven programming, networking and more.</p>
+        </div>
+        <div class="timeline-item">
+          <!-- TODO: put your senior high school name and years below -->
+          <h3>Senior High School · General Academic Strand (GAS)</h3>
+          <p><strong>[School name]</strong> · [Years]</p>
+          <p>Graduated with Honors · 94 GWA</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Junior High School</h3>
+          <p>Graduated With High Honors · Grade 10</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS (bar width comes from data-level, animated in script.js) ===== -->
+    <section class="reveal" id="skills">
+      <div class="section-head">
+        <p class="eyebrow">Skills</p>
+        <h2>Technical skills</h2>
+      </div>
+      <div class="grid" style="grid-template-columns: repeat(auto-fill, minmax(190px, 1fr))">
+        <div class="card"><h3>HTML</h3></div>
+        <div class="card"><h3>CSS</h3></div>
+        <div class="card"><h3>JavaScript</h3></div>
+        <div class="card"><h3>Java</h3></div>
+        <div class="card"><h3>Git &amp; GitHub</h3></div>
+        <div class="card"><h3>Networking</h3></div>
+        <div class="card"><h3>Electronics (mobile phone hardware / troubleshooting)</h3></div>
+      </div>
+      <p style="margin-top:1.2rem"><strong style="color:var(--text)">People skills:</strong> communication · leadership · multitasking</p>
+    </section>
+
+    <!-- ===== HOBBIES ===== -->
+    <section class="reveal" id="hobbies">
+      <div class="section-head">
+        <p class="eyebrow">Beyond code</p>
+        <h2>Hobbies</h2>
+      </div>
+      <div class="grid">
+        <div class="card"><h3>🏀 Basketball</h3><p>Teamwork, discipline and a good way to recharge.</p></div>
+        <div class="card"><h3>🎮 Online games</h3><p>Strategy, quick decisions and playing with friends.</p></div>
+        <div class="card"><h3>📣 Cheerdance</h3><p>Performance, coordination and school spirit.</p></div>
+      </div>
+    </section>
+
+    <!-- ===== AWARDS ===== -->
+    <section class="reveal" id="awards">
+      <div class="section-head">
+        <p class="eyebrow">Recognition</p>
+        <h2>Awards &amp; achievements</h2>
+      </div>
+      <div class="grid">
+        <div class="card"><span class="tag">Award</span><h3>Outstanding Leadership Award</h3><p>Recognized for leading and inspiring classmates.</p></div>
+        <div class="card"><span class="tag">Grade 11</span><h3>Best in Impromptu Speech</h3><p>Oral Communication: best speaker in impromptu speaking.</p></div>
+        <div class="card"><span class="tag">Grade 12</span><h3>Best Quantitative Research Paper</h3><p>Top quantitative research paper of the batch.</p></div>
+        <div class="card"><span class="tag">Award</span><h3>3rd Best Paper, Qualitative Research</h3><p>Placed third in qualitative research.</p></div>
+        <div class="card"><span class="tag">Grade 11</span><h3>Best Research Leader</h3><p>Led my research group to a strong output.</p></div>
+        <div class="card"><span class="tag">Award</span><h3>Cheerleader of the Year (2×)</h3><p>Named Cheerleader of the Year two times.</p></div>
+        <div class="card"><span class="tag">Grade 10</span><h3>With High Honors</h3><p>Junior high school academic excellence.</p></div>
+        <div class="card"><span class="tag">College</span><h3>Dean's List</h3><p>1st semester, 1st year at NBSC.</p></div>
+      </div>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> Client Ryan E. Tadem · Event Driven Programming Final Exam</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | Client Ryan E. Tadem</title>
+  <meta name="description" content="Contact Client Ryan E. Tadem and explore locations around Bukidnon on an interactive map." />
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Leaflet CSS from the CDN (must load BEFORE our own map.css) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="map.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <strong>Client Tadem</strong>
+    <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+      <span class="theme-icon">🌙</span><span class="theme-label" hidden></span>
+    </button>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">CT</span> Client Tadem</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html">Overview</a>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+        <span class="theme-icon">🌙</span><span class="theme-label">Dark mode</span>
+      </button>
+      <small>BSIT · NBSC</small>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- ===== CONTACT DETAILS + FORM ===== -->
+    <section id="contact">
+      <p class="eyebrow">Contact</p>
+      <h1>Let's get in touch</h1>
+      <p class="lead">Have a question or want to collaborate? Send me a message.</p>
+
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Details</h3>
+          <ul class="contact-list">
+            <li><strong>Name</strong>Client Ryan E. Tadem</li>
+            <li><strong>School</strong>Northern Bukidnon State College · BSIT</li>
+            <!-- TODO: replace with your real email, phone and GitHub link -->
+            <li><strong>Email</strong><a href="mailto:clientryantadem194@gmail.com">clientryantadem194@gmail.com</a></li>
+            <li><strong>Facebook</strong><a href="https://www.facebook.com/sdatryry/" target="_blank" rel="noopener noreferrer">facebook.com/sdatryry ↗</a></li>
+            <li><strong>GitHub</strong><a href="https://github.com/clientryantadem" target="_blank" rel="noopener noreferrer">github.com/clientryantadem ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Send a message</h3>
+          <!-- Submit is handled by initContactForm() in script.js -->
+          <form id="contactForm" novalidate>
+            <label>Name <input type="text" name="name" autocomplete="name" required /></label>
+            <label>Email <input type="email" name="email" autocomplete="email" required /></label>
+            <label>Message <textarea name="message" required></textarea></label>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LEAFLET MAP ===== -->
+    <section id="map-section">
+      <div class="section-head">
+        <p class="eyebrow">Interactive map</p>
+        <h2>Places around me</h2>
+        <p>Click a name in the list to fly to its marker and open the popup, or click any marker on the map.</p>
+      </div>
+
+      <div class="map-layout">
+        <!-- Left: filter buttons + clickable list (both filled in by map.js) -->
+        <div class="location-panel">
+          <div class="map-filters" id="mapFilters"></div>
+          <ul class="location-list" id="locationList"></ul>
+        </div>
+
+        <!-- Right: the map itself. Leaflet draws inside this div. -->
+        <div id="map" role="application" aria-label="Interactive map of 12 locations"></div>
+      </div>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> Client Ryan E. Tadem · Event Driven Programming Final Exam</footer>
+  </main>
+
+  <!-- Leaflet JS from the CDN must load BEFORE map.js -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+  <script src="map.js"></script>
+</body>
+</html>

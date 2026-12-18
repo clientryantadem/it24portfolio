@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio | Client Ryan E. Tadem</title>
+  <meta name="description" content="Class activities and personal projects by Client Ryan E. Tadem." />
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <strong>Client Tadem</strong>
+    <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+      <span class="theme-icon">🌙</span><span class="theme-label" hidden></span>
+    </button>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">CT</span> Client Tadem</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html">Overview</a>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" data-theme-toggle type="button" aria-label="Toggle dark and light mode">
+        <span class="theme-icon">🌙</span><span class="theme-label">Dark mode</span>
+      </button>
+      <small>BSIT · NBSC</small>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <section id="top">
+      <p class="eyebrow">Portfolio</p>
+      <h1>My activities &amp; projects</h1>
+      <p class="lead">Activities from my classes plus my other personal and academic work. Every card opens in a new tab.</p>
+
+    
+    </section>
+
+    <!-- Filter buttons: handled by initFilters() in script.js -->
+    <section>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="class">Class activities</button>
+        <button class="filter-btn" type="button" data-filter="personal">Personal / Other</button>
+      </div>
+
+      <!-- Each <a class="card project-card"> is one clickable project.
+           target="_blank" rel="noopener noreferrer" => opens in a NEW TAB safely.
+           data-category is used by the filter buttons. -->
+      <div class="grid">
+
+        <a class="card project-card" data-category="class"
+           href="https://mcdodong.vercel.app/" target="_blank" rel="noopener noreferrer">
+          <div class="project-thumb">Preview · MC Dodong</div>
+          <div class="project-body">
+            <div class="tag-list"><span class="tag">Class</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+            <h3>MC Dodong</h3>
+            <p>A multi-page website for a fictional budget-friendly restaurant, with Home, Menu, Promos and About Us pages.</p>
+            <span class="project-link">Open live site ↗</span>
+          </div>
+        </a>
+
+        <a class="card project-card" data-category="class"
+           href="https://onebrgy.vercel.app/" target="_blank" rel="noopener noreferrer">
+          <div class="project-thumb">Preview · OneBrgy</div>
+          <div class="project-body">
+            <div class="tag-list"><span class="tag">Class</span><span class="tag">JavaScript</span><span class="tag">Vercel</span></div>
+            <h3>OneBrgy</h3>
+            <p>A community portal where residents report local problems, track ticket status, and read barangay and SK announcements, with a staff login for officials.</p>
+            <span class="project-link">Open live site ↗</span>
+          </div>
+        </a>
+
+        <a class="card project-card" data-category="class"
+           href="https://github.com/clientryantadem/IT21-20A-PROJECT" target="_blank" rel="noopener noreferrer">
+          <div class="project-thumb">Preview · IT21-20A Project</div>
+          <div class="project-body">
+            <div class="tag-list"><span class="tag">Class</span><span class="tag">GitHub</span></div>
+            <h3>IT21-20A Project</h3>
+            <p>[Short description of this project: what it does and which technologies it uses.]</p>
+            <span class="project-link">View repository ↗</span>
+          </div>
+        </a>
+
+        <a class="card project-card" data-category="personal"
+           href="https://tdzweather.vercel.app/" target="_blank" rel="noopener noreferrer">
+          <div class="project-thumb">Preview · Applets</div>
+          <div class="project-body">
+            <div class="tag-list"><span class="tag">Personal</span><span class="tag">JavaScript</span><span class="tag">Vercel</span></div>
+            <h3>Applets (Weather &amp; Tools)</h3>
+            <p>A small collection of web tools: a to-do list, campus map, weather app, forecast and weather map, with a dark mode toggle.</p>
+            <span class="project-link">Open live site ↗</span>
+          </div>
+        </a>
+
+  
+
+      
+
+      </div>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> Client Ryan E. Tadem · Event Driven Programming Final Exam</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
